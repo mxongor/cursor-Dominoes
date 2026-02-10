@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dominoes</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gray-100 flex items-center justify-center font-sans">
+  <div class="bg-white rounded-2xl shadow-xl w-full max-w-3xl px-8 py-6">
+    <!-- Top bar -->
+    <div class="flex items-center justify-between mb-6">
+      <h1 class="text-2xl font-bold text-black">Dominoes</h1>
+      <button
+        id="clearDataBtn"
+        class="px-4 py-2 rounded-full border border-gray-700 text-gray-800 bg-white text-sm hover:bg-gray-50 transition"
+      >
+        Clear Data
+      </button>
+    </div>
+
+    <!-- Main content: two columns -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <!-- Column A (Green theme) -->
+      <div class="flex flex-col h-full">
+        <div class="mb-3">
+          <h2 id="totalAText" class="text-xl font-bold text-gray-900">
+            Total A: 0
+          </h2>
+        </div>
+
+        <div class="mb-4">
+          <input
+            id="inputA"
+            type="number"
+            placeholder="Enter a number for A"
+            class="w-full border border-gray-300 rounded-lg px-3 py-2 text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-400 focus:border-emerald-400"
+          />
+        </div>
+
+        <div class="mb-2">
+          <span class="text-sm font-semibold text-emerald-600">History:</span>
+        </div>
+        <div
+          id="historyA"
+          class="flex-1 border border-gray-200 rounded-lg px-3 py-2 text-gray-800 text-sm overflow-y-auto max-h-48"
+        >
+          <!-- History items for A injected here -->
+        </div>
+
+        <div class="mt-4">
+          <button
+            id="addABtn"
+            class="w-full py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-semibold text-sm shadow-sm transition"
+          >
+            Add to A
+          </button>
+        </div>
+      </div>
+
+      <!-- Column B (Red theme) -->
+      <div class="flex flex-col h-full">
+        <div class="mb-3">
+          <h2 id="totalBText" class="text-xl font-bold text-gray-900">
+            Total B: 0
+          </h2>
+        </div>
+
+        <div class="mb-4">
+          <input
+            id="inputB"
+            type="number"
+            placeholder="Enter a number for B"
+            class="w-full border border-gray-300 rounded-lg px-3 py-2 text-gray-900 focus:outline-none focus:ring-2 focus:ring-rose-400 focus:border-rose-400"
+          />
+        </div>
+
+        <div class="mb-2">
+          <span class="text-sm font-semibold text-rose-600">History:</span>
+        </div>
+        <div
+          id="historyB"
+          class="flex-1 border border-gray-200 rounded-lg px-3 py-2 text-gray-800 text-sm overflow-y-auto max-h-48"
+        >
+          <!-- History items for B injected here -->
+        </div>
+
+        <div class="mt-4">
+          <button
+            id="addBBtn"
+            class="w-full py-3 rounded-full bg-rose-500 hover:bg-rose-600 text-white font-semibold text-sm shadow-sm transition"
+          >
+            Add to B
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
+
